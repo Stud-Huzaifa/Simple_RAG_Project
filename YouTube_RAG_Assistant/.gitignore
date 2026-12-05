@@ -1,0 +1,10 @@
+# Local credentials and persisted data
+.env
+chroma_db/
+
+# Python generated files and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/

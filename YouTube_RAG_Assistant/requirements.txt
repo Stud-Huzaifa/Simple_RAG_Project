@@ -1,0 +1,8 @@
+python-dotenv
+youtube-transcript-api
+langchain-text-splitters
+langchain-openai
+langchain-core
+langchain-groq
+langchain-chroma
+chromadb
